@@ -1,0 +1,24 @@
+{
+  "prompts": [
+    {
+      "category": "General Knowledge",
+      "prompt": "Explain machine learning in simple terms."
+    },
+    {
+      "category": "Reasoning",
+      "prompt": "If a train travels at 80 km/h and needs to cover 200 km, how long will it take? Explain your reasoning step by step."
+    },
+    {
+      "category": "Creative Writing",
+      "prompt": "Write a short story about a robot discovering emotions for the first time."
+    },
+    {
+      "category": "Coding",
+      "prompt": "Write a Python function to check if a given string is a palindrome. Include a docstring and example usage."
+    },
+    {
+      "category": "Summarization",
+      "prompt": "Summarize the key differences between supervised, unsupervised, and reinforcement learning in 3 bullet points."
+    }
+  ]
+}

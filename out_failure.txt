@@ -1,0 +1,202 @@
+
+==================================================
+Query: What is RAG?
+==================================================
+
+============================================================
+[RAG TRACE] OBSERVABILITY DATA
+============================================================
+
+[1] RETRIEVAL (Query: 'What is RAG?')
+  1. [MOST RELEVANT] Score: 0.5877 | Chunk: Retrieve-Augmented Generation (RAG) is a powerful architecture that augments the capabilities of a L...
+  2. Score: 0.2094 | Chunk: Vector databases are specifically designed to store and search efficiently over vector embeddings. T...
+  3. Score: 0.1029 | Chunk: Sentence Transformers are a family of Python models that can embed text into high-dimensional vector...
+
+[2] EXACT PROMPT SENT TO MODEL
+----------------------------------------
+Answer the question based ONLY on the context below:
+
+--- Context 1 ---
+Retrieve-Augmented Generation (RAG) is a powerful architecture that augments the capabilities of a Large Language Model (LLM) by providing it with external information retrieved from a database. This prevents hallucination and provides up-to-date facts without needing to retrain the model.
+
+--- Context 2 ---
+Vector databases are specifically designed to store and search efficiently over vector embeddings. They use techniques like HNSW or IVF to approximate nearest neighbors across millions of records in mere milliseconds, making them perfect for RAG pipelines.
+
+--- Context 3 ---
+Sentence Transformers are a family of Python models that can embed text into high-dimensional vectors. When we embed a sentence, we map its semantic meaning to a point in space. Sentences with similar meanings will be placed close together in this vector space.
+
+Question: What is RAG?
+----------------------------------------
+
+[3] TIMING BREAKDOWN
+  Embedding : 4.4344 s
+  Retrieval : 0.0001 s
+  Generation: 43.2447 s
+  Total     : 47.6792 s
+
+[4] LENGTH INFO
+  Context : 807 chars (~201 tokens)
+  Response: 225 chars (~56 tokens)
+============================================================
+
+
+[5] FAILURE ANALYSIS
+  Confidence: HIGH
+============================================================
+
+
+Final Answer:
+ Based on the provided context, RAG (Retrieve-Augmented Generation) is a powerful architecture that augments the capabilities of a Large Language Model (LLM) by providing it with external information retrieved from a database.
+
+==================================================
+Query: Explain embeddings
+==================================================
+
+============================================================
+[RAG TRACE] OBSERVABILITY DATA
+============================================================
+
+[1] RETRIEVAL (Query: 'Explain embeddings')
+  1. [MOST RELEVANT] Score: 0.4051 | Chunk: Sentence Transformers are a family of Python models that can embed text into high-dimensional vector...
+  2. Score: 0.3814 | Chunk: Vector databases are specifically designed to store and search efficiently over vector embeddings. T...
+  3. Score: 0.2713 | Chunk: Retrieve-Augmented Generation (RAG) is a powerful architecture that augments the capabilities of a L...
+
+[2] EXACT PROMPT SENT TO MODEL
+----------------------------------------
+Answer the question based ONLY on the context below:
+
+--- Context 1 ---
+Sentence Transformers are a family of Python models that can embed text into high-dimensional vectors. When we embed a sentence, we map its semantic meaning to a point in space. Sentences with similar meanings will be placed close together in this vector space.
+
+--- Context 2 ---
+Vector databases are specifically designed to store and search efficiently over vector embeddings. They use techniques like HNSW or IVF to approximate nearest neighbors across millions of records in mere milliseconds, making them perfect for RAG pipelines.
+
+--- Context 3 ---
+Retrieve-Augmented Generation (RAG) is a powerful architecture that augments the capabilities of a Large Language Model (LLM) by providing it with external information retrieved from a database. This prevents hallucination and provides up-to-date facts without needing to retrain the model.
+
+Question: Explain embeddings
+----------------------------------------
+
+[3] TIMING BREAKDOWN
+  Embedding : 3.9271 s
+  Retrieval : 0.0001 s
+  Generation: 36.8007 s
+  Total     : 40.7280 s
+
+[4] LENGTH INFO
+  Context : 807 chars (~201 tokens)
+  Response: 360 chars (~90 tokens)
+============================================================
+
+
+[5] FAILURE ANALYSIS
+  Confidence: LOW
+  - Model uncertain (similar chunk scores)
+  - Retrieved content may not match query
+============================================================
+
+
+Final Answer:
+ Based on Context 1, embeddings refer to the process of mapping sentences into high-dimensional vectors in space, where similar sentences with the same semantic meaning are placed close together. In other words, embeddings capture the meaning or content of a sentence and represent it as a numerical vector that can be used for further processing or comparison.
+
+==================================================
+Query: What are vector databases?
+==================================================
+
+============================================================
+[RAG TRACE] OBSERVABILITY DATA
+============================================================
+
+[1] RETRIEVAL (Query: 'What are vector databases?')
+  1. [MOST RELEVANT] Score: 0.7400 | Chunk: Vector databases are specifically designed to store and search efficiently over vector embeddings. T...
+  2. Score: 0.2452 | Chunk: FAISS (Facebook AI Similarity Search) is a library that allows developers to quickly search for embe...
+  3. Score: 0.1995 | Chunk: Retrieve-Augmented Generation (RAG) is a powerful architecture that augments the capabilities of a L...
+
+[2] EXACT PROMPT SENT TO MODEL
+----------------------------------------
+Answer the question based ONLY on the context below:
+
+--- Context 1 ---
+Vector databases are specifically designed to store and search efficiently over vector embeddings. They use techniques like HNSW or IVF to approximate nearest neighbors across millions of records in mere milliseconds, making them perfect for RAG pipelines.
+
+--- Context 2 ---
+FAISS (Facebook AI Similarity Search) is a library that allows developers to quickly search for embeddings of multimedia documents that are similar to each other. It solves limitations of traditional database search engines that only look for exact terminology matches.
+
+--- Context 3 ---
+Retrieve-Augmented Generation (RAG) is a powerful architecture that augments the capabilities of a Large Language Model (LLM) by providing it with external information retrieved from a database. This prevents hallucination and provides up-to-date facts without needing to retrain the model.
+
+Question: What are vector databases?
+----------------------------------------
+
+[3] TIMING BREAKDOWN
+  Embedding : 4.2976 s
+  Retrieval : 0.0001 s
+  Generation: 34.9230 s
+  Total     : 39.2207 s
+
+[4] LENGTH INFO
+  Context : 815 chars (~203 tokens)
+  Response: 285 chars (~71 tokens)
+============================================================
+
+
+[5] FAILURE ANALYSIS
+  Confidence: HIGH
+============================================================
+
+
+Final Answer:
+ Based on the given contexts, vector databases are specifically designed to store and search efficiently over vector embeddings. They use techniques like HNSW or IVF to approximate nearest neighbors across millions of records in mere milliseconds, making them perfect for RAG pipelines.
+
+==================================================
+Query: What is cricket?
+==================================================
+
+============================================================
+[RAG TRACE] OBSERVABILITY DATA
+============================================================
+
+[1] RETRIEVAL (Query: 'What is cricket?')
+  1. [MOST RELEVANT] Score: 0.1146 | Chunk: Retrieve-Augmented Generation (RAG) is a powerful architecture that augments the capabilities of a L...
+  2. Score: 0.1066 | Chunk: Local Language Models, such as those run by Ollama, give developers the ability to run inference ent...
+  3. Score: 0.0999 | Chunk: FAISS (Facebook AI Similarity Search) is a library that allows developers to quickly search for embe...
+
+[2] EXACT PROMPT SENT TO MODEL
+----------------------------------------
+Answer the question based ONLY on the context below:
+
+--- Context 1 ---
+Retrieve-Augmented Generation (RAG) is a powerful architecture that augments the capabilities of a Large Language Model (LLM) by providing it with external information retrieved from a database. This prevents hallucination and provides up-to-date facts without needing to retrain the model.
+
+--- Context 2 ---
+Local Language Models, such as those run by Ollama, give developers the ability to run inference entirely on their own machine. This is beneficial for privacy-sensitive applications or low-latency local scripts where roundtrips to an external cloud API are not desired.
+
+--- Context 3 ---
+FAISS (Facebook AI Similarity Search) is a library that allows developers to quickly search for embeddings of multimedia documents that are similar to each other. It solves limitations of traditional database search engines that only look for exact terminology matches.
+
+Question: What is cricket?
+----------------------------------------
+
+[3] TIMING BREAKDOWN
+  Embedding : 3.8945 s
+  Retrieval : 0.0001 s
+  Generation: 39.6076 s
+  Total     : 43.5022 s
+
+[4] LENGTH INFO
+  Context : 828 chars (~207 tokens)
+  Response: 255 chars (~63 tokens)
+============================================================
+
+
+[5] FAILURE ANALYSIS
+  Confidence: LOW
+  - Low retrieval relevance
+  - Model uncertain (similar chunk scores)
+  - Possible hallucination
+  - Retrieved content may not match query
+============================================================
+
+
+Final Answer:
+ There is no mention of "cricket" in any of the provided contexts. The contexts discuss different AI-related topics, such as language models, databases, and similarity search libraries. Therefore, I cannot answer the question based on the provided context.

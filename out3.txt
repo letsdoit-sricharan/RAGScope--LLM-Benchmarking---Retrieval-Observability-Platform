@@ -1,0 +1,110 @@
+Building FAISS index from data/sample.txt...
+Index built with 5 chunks.
+
+============================================================
+[RAG TRACE] OBSERVABILITY DATA
+============================================================
+
+[1] RETRIEVAL (Query: 'What is RAG?')
+  1. [MOST RELEVANT] Score: 0.5877 | Chunk: Retrieve-Augmented Generation (RAG) is a powerful architecture that augments the capabilities of a L...
+  2. Score: 0.2094 | Chunk: Vector databases are specifically designed to store and search efficiently over vector embeddings. T...
+  3. Score: 0.1029 | Chunk: Sentence Transformers are a family of Python models that can embed text into high-dimensional vector...
+
+[2] EXACT PROMPT SENT TO MODEL
+----------------------------------------
+Answer the question based ONLY on the context below:
+
+--- Context 1 ---
+Retrieve-Augmented Generation (RAG) is a powerful architecture that augments the capabilities of a Large Language Model (LLM) by providing it with external information retrieved from a database. This prevents hallucination and provides up-to-date facts without needing to retrain the model.
+
+--- Context 2 ---
+Vector databases are specifically designed to store and search efficiently over vector embeddings. They use techniques like HNSW or IVF to approximate nearest neighbors across millions of records in mere milliseconds, making them perfect for RAG pipelines.
+
+--- Context 3 ---
+Sentence Transformers are a family of Python models that can embed text into high-dimensional vectors. When we embed a sentence, we map its semantic meaning to a point in space. Sentences with similar meanings will be placed close together in this vector space.
+
+Question: What is RAG?
+----------------------------------------
+
+[3] TIMING BREAKDOWN
+  Embedding : 12.6833 s
+  Retrieval : 0.0001 s
+  Generation: 27.8025 s
+  Total     : 40.4859 s
+
+[4] LENGTH INFO
+  Context : 807 chars (~201 tokens)
+  Response: 293 chars (~73 tokens)
+============================================================
+
+
+
+--- Returned Dictionary ---
+{'answer': 'Retrieve-Augmented Generation (RAG) refers to an architecture that '
+           'enhances the functionality of Large Language Models (LLMs). It '
+           'achieves this by supplying external information from a database, '
+           'which helps avoid hallucinations and ensures access to current '
+           'facts without retraining the model.',
+ 'trace': {'lengths': {'context_approx_tokens': 201,
+                       'context_chars': 807,
+                       'response_approx_tokens': 73,
+                       'response_chars': 293},
+           'prompt': 'Answer the question based ONLY on the context below:\n'
+                     '\n'
+                     '--- Context 1 ---\n'
+                     'Retrieve-Augmented Generation (RAG) is a powerful '
+                     'architecture that augments the capabilities of a Large '
+                     'Language Model (LLM) by providing it with external '
+                     'information retrieved from a database. This prevents '
+                     'hallucination and provides up-to-date facts without '
+                     'needing to retrain the model.\n'
+                     '\n'
+                     '--- Context 2 ---\n'
+                     'Vector databases are specifically designed to store and '
+                     'search efficiently over vector embeddings. They use '
+                     'techniques like HNSW or IVF to approximate nearest '
+                     'neighbors across millions of records in mere '
+                     'milliseconds, making them perfect for RAG pipelines.\n'
+                     '\n'
+                     '--- Context 3 ---\n'
+                     'Sentence Transformers are a family of Python models that '
+                     'can embed text into high-dimensional vectors. When we '
+                     'embed a sentence, we map its semantic meaning to a point '
+                     'in space. Sentences with similar meanings will be placed '
+                     'close together in this vector space.\n'
+                     '\n'
+                     'Question: What is RAG?',
+           'query': 'What is RAG?',
+           'response': 'Retrieve-Augmented Generation (RAG) refers to an '
+                       'architecture that enhances the functionality of Large '
+                       'Language Models (LLMs). It achieves this by supplying '
+                       'external information from a database, which helps '
+                       'avoid hallucinations and ensures access to current '
+                       'facts without retraining the model.',
+           'retrieved_chunks': ['Retrieve-Augmented Generation (RAG) is a '
+                                'powerful architecture that augments the '
+                                'capabilities of a Large Language Model (LLM) '
+                                'by providing it with external information '
+                                'retrieved from a database. This prevents '
+                                'hallucination and provides up-to-date facts '
+                                'without needing to retrain the model.',
+                                'Vector databases are specifically designed to '
+                                'store and search efficiently over vector '
+                                'embeddings. They use techniques like HNSW or '
+                                'IVF to approximate nearest neighbors across '
+                                'millions of records in mere milliseconds, '
+                                'making them perfect for RAG pipelines.',
+                                'Sentence Transformers are a family of Python '
+                                'models that can embed text into '
+                                'high-dimensional vectors. When we embed a '
+                                'sentence, we map its semantic meaning to a '
+                                'point in space. Sentences with similar '
+                                'meanings will be placed close together in '
+                                'this vector space.'],
+           'scores': [0.5876756906509399,
+                      0.2093663215637207,
+                      0.10285450518131256],
+           'timings': {'embedding_time': 12.6833,
+                       'generation_time': 27.8025,
+                       'retrieval_time': 0.0001,
+                       'total_time': 40.4859}}}
